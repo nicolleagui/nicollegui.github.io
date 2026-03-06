@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Ledger&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ultra&family=Yeseva+One&display=swap');
+
+:root{
+ --color-fondo:#FAF8F1;
+ --color-secundario:#FAEAB1;
+ --color-acento:#34656D;
+ --color-texto:#334443;
+ --color-texto-titulos:#FFFFFF;
+
+ /* Variaciones para tablas */
+ --acento-oscuro:#274E54;
+ --acento-medio:#3F7C85;
+ --acento-claro:#6FA5AC;
+ --acento-suave:#CFE3E6;
+ --secundario-suave:#FFF3C9;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--color-fondo);
+    font-family: "Montserrat", sans-serif;
+    color: var(--color-texto);
+}
+
+/* HEADER */
+
+header{
+    background-color: var(--color-acento);
+    color: var(--color-texto-titulos);
+    height: 100px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* NAV */
+
+nav{
+    text-align: center;
+    background-color: var(--color-secundario);
+    padding: 20px;
+}
+
+nav ul li {
+    width: 120px;
+    display: inline-block;
+    background-color: var(--color-fondo);
+    margin: 10px;
+    text-align: center;
+    padding: 10px;
+    border: 3px solid var(--color-acento);
+    border-radius: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: bold;
+}
+
+/* MAIN */
+
+main{
+    padding: 50px;
+    text-align: left;
+}
+
+main section{
+    width: 70%;
+    background-color: var(--color-secundario);
+    margin: 30px auto;
+    padding: 30px;
+    color: var(--color-texto);
+    border-radius: 15px;
+}
+
+/* TITULOS */
+
+h1, h2{
+    font-family: "Ledger", serif;
+    font-size: 48px;
+    font-weight: 100;
+}
+
+main section h2{
+    margin-bottom: 30px;
+}
+
+main section p{
+    margin: 20px 0;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: var(--color-acento);
+    color: var(--color-texto-titulos);
+    padding: 50px;
+    text-align: center;
+    font-size: large;
+}
+
+/* CAJAS */
+
+.box-oscuro{
+    background-color: var(--acento-oscuro);
+    color: var(--color-texto-titulos);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ========================= */
+/* TABLA 1 – Formal profunda */
+/* ========================= */
+
+#simple{
+    width: 100%;
+    border: 4px solid var(--acento-oscuro);
+    border-collapse: separate;
+    border-spacing: 8px;
+    margin: 30px auto;
+    background-color: var(--color-fondo);
+}
+
+#simple thead th{
+    background-color: var(--acento-oscuro);
+    color: #FFFFFF;
+    padding: 10px;
+    font-weight: bold;
+}
+
+#simple tbody td{
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    border: 2px solid var(--acento-medio);
+    padding: 8px;
+}
+
+/* ========================= */
+/* TABLA 2 – Cálida luminosa */
+/* ========================= */
+
+#tabla2{
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+#tabla2, 
+#tabla2 th, 
+#tabla2 td{
+    border: 4px solid var(--acento-medio);
+}
+
+#tabla2 th{
+    background-color: var(--acento-medio);
+    color: var(--color-texto-titulos);
+}
+
+#tabla2 td{
+    background-color: var(--secundario-suave);
+    color: var(--color-texto);
+    padding: 10px;
+}
+
+/* ========================= */
+/* TABLA 3 – Moderna alternada */
+/* ========================= */
+
+#tabla3{
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+#tabla3, 
+#tabla3 th, 
+#tabla3 td{
+    border: 3px solid var(--acento-claro);
+}
+
+#tabla3 th{
+    background-color: var(--acento-claro);
+    color: var(--color-texto-titulos);
+    padding: 15px;
+}
+
+#tabla3 td{
+    padding: 15px;
+}
+
+#tabla3 tbody tr:nth-child(even){
+    background-color: var(--acento-suave);
+}
+
+#tabla3 tbody tr:nth-child(odd){
+    background-color: var(--color-fondo);
+}
+
+/* ========================= */
+/* TABLA 4 – Interactiva hover */
+/* ========================= */
+
+#tabla4{
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+#tabla4 th{
+    background-color: var(--acento-oscuro);
+    color: var(--color-texto-titulos);
+    height: 50px;
+}
+
+#tabla4 td{
+    padding: 10px;
+    border: 3px solid var(--acento-medio);
+    background-color: var(--color-fondo);
+}
+
+#tabla4 tbody tr:hover{
+    background-color: var(--acento-suave);
+}
+
+/* ========================= */
+/* TABLA STYLE 1 – Compacta */
+/* ========================= */
+
+.tabla-style-1{
+    border: 2px solid var(--acento-claro);
+    margin: 30px auto;
+    width: 50%;
+    border-collapse: collapse;
+}
+
+.tabla-style-1 th{
+    background-color: var(--acento-claro);
+    color: var(--color-texto-titulos);
+}
+
+.tabla-style-1 td{
+    background-color: var(--secundario-suave);
+    color: var(--color-texto);
+}
+
+.tabla-style-1 th, 
+.tabla-style-1 td{
+    padding: 12px;
+    border: 2px solid var(--acento-medio);
+}
+
+/* IMÁGENES */
+
+.imagen-small{ width: 220px; height: auto; }
+.imagen-medium{ width: 170px; height: auto; }
+
+.centrar, .centrar-media{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.alineacion-centrada{ text-align: center; }
+
+.imagen-flotante-der{ float: right; }
+
+.img-flotante-izq{
+    float: left;
+    margin-right: 20px;
+}
+
+.imagen-circular{ border-radius: 50%; }
+
+.imagen-bordes-redondeados{
+    border-radius: 30px;
+    border: 5px solid var(--color-acento);
+}
+
+.imagen-margenes{ margin: 10px; }
+
+/* FILTROS */
+
+.img-filtro-grises{ filter: grayscale(100%); }
+.img-filtro-sepia{ filter: sepia(100%); }
+.img-filtro-brillo{ filter: brightness(120%); }
+.img-filtro-contraste{ filter: contrast(150%); }
+.img-filtro-saturacion{ filter: saturate(200%); }
+.img-filtro-negativo{ filter: invert(100%); }
+.img-filtro-blur{ filter: blur(3px); }
+.img-filtro-opacidad{ filter: opacity(50%); }
+.img-filtro-sombra{ filter: drop-shadow(10px 10px 20px rgba(52,101,109,0.4)); }
+
+/* FORMULARIO */
+
+form{
+    background-color: var(--color-secundario);
+    width: 80%;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 30px auto;
+}
+
+label{
+    width: 100%;
+    display: block;
+    margin: 10px 0;
+}
+
+input[type=text], 
+input[type=password], 
+select{
+    background-color: var(--color-fondo);
+    width: 100%;
+    padding: 10px;
+    color: var(--color-texto);
+    font-size: medium;
+    border: 2px solid var(--color-acento);
+    border-radius: 8px;
+}
+
+input[type=submit]{
+    margin-top: 30px;
+    width: 30%;
+    background-color: var(--color-acento);
+    color: var(--color-texto-titulos);
+    padding: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type=submit]:hover{
+    background-color: var(--color-texto);
+}
+
+form div{
+    margin-top: 20px;
+}
+
+form div input, 
+form div label{
+    width: auto;
+    display: inline;
+    margin-right: 10px;
+}
+
+/* VIDEO */
+
+.video-media{
+    width: 50%;
+    height: auto;
+}
